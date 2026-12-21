@@ -1,6 +1,6 @@
 # CAPD rounding-mode reproducer
 
-Minimal private reproducer extracted from OBJ-09 / PUB-13 work.
+Minimal reproducer extracted from OBJ-09 / PUB-13 work.
 
 ## What this shows
 
